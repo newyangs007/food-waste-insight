@@ -7,6 +7,7 @@
 - [음식물처리기 브랜드 비교 — 타깃·페르소나·USP·광고모델](https://newyangs007.github.io/food-waste-insight/brands.html)
 - [음식물처리기 네이버 쇼핑라이브 성과 — 출연자·시청·구매자](https://newyangs007.github.io/food-waste-insight/live.html)
 - [음식물처리기 가격 추이 — 3L·2L 모델 월평균 최저가](https://newyangs007.github.io/food-waste-insight/price.html)
+- [음식물처리기 리뷰 분석 — 인기 모델 별점·장단점·와우/페인포인트](https://newyangs007.github.io/food-waste-insight/review.html)
 - [음식물처리기 검색 트렌드 — 월별 검색량과 계절 인사이트](https://newyangs007.github.io/food-waste-insight/trend.html)
 - [음식물처리기 최신 뉴스 — 판촉·신제품·소송](https://newyangs007.github.io/food-waste-insight/news.html)
 - [음식물처리기 자주 묻는 질문 — 데이터로 답하기](https://newyangs007.github.io/food-waste-insight/faq.html)
@@ -65,24 +66,6 @@
 - 음식물처리기 2.7L(2.7L, FA01A): 타깃 신혼부부·육아 가정 · 2인 가구. 페르소나 혼수를 준비하는 30대 초반 부부. 좁은 주방에 맞는 18cm 폭과 아이 낮잠을 깨우지 않는 저소음을 중시한다. USP 공간·용량 — 동급 최소 18cm, 2.7L / 150℃ 풀커버 히팅 — 40초 만에 건조 활성화 / V-Cut Blade — 4Blade, 2mm. 정가 699,000원, 다나와 최저가 405,220원.
 
 ## 네이버 쇼핑라이브 (2026.09.16 ~ 12.09)
-- 2026-12-21 미닉스 | 미닉스 라이브 | 출연 표기 없음 | 누적 시청 536 | 구매자 1 | 전환 0.19% |  | https://view.shoppinglive.naver.com/replays/2118124
-- 2026-12-16 바이툴즈 | [블루밍]바이툴즈 홀리데이 특가💗 올해 마지막 한시간 한정! | 출연 표기 없음 | 누적 시청 74 | 구매자 0 | 전환 0.00% |  | https://view.shoppinglive.naver.com/replays/2088593
-- 2026-12-12 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126368
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126367
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126366
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126364
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126363
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126362
-- 2026-12-11 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126359
-- 2026-12-11 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2126357
-- 2026-12-11 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 1 | 구매자 0 | 전환 0.00% |  | https://view.shoppinglive.naver.com/replays/2126355
-- 2026-12-11 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125419
-- 2026-12-10 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125418
-- 2026-12-10 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125416
-- 2026-12-10 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125415
-- 2026-12-10 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125385
-- 2026-12-10 쿠쿠 | [AI]LIVE쿠폰지급❤️쿠쿠·미닉스 음식물처리기 필터&실내탈취제 특가! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2125384
-- 2026-12-10 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 0 | 구매자 0 | 전환 - |  | https://view.shoppinglive.naver.com/replays/2123908
 - 2026-12-09 쿠쿠 | [AI]쿠폰지급❤️실내탈취제부터 쿠쿠·미닉스 음식물처리기 필터까지! | 출연 표기 없음 | 누적 시청 48 | 구매자 2 | 전환 4.17% |  | https://view.shoppinglive.naver.com/replays/2123907
 - 2026-11-24 미닉스 | [미닉스x김영철] 블랙프라이데이 창고 대방출 | 출연 김영철 | 누적 시청 248801 | 구매자 601 | 전환 0.24% | 블랙프라이데이 창고 대방출(세부 미확인) | https://view.shoppinglive.naver.com/replays/2105179
 - 2026-11-13 쿠첸 | 쿠첸 김장시즌📢꼭 필요한 가전 밥솥&음식물처리기 LIVE SHOW | 출연 표기 없음 | 누적 시청 53358 | 구매자 29 | 전환 0.05% | 장바구니 쿠폰 7% + 최대 12% 적립 + 6개월 무이자 + 3중 활성탄 필터 증정(밥솥 동시 판매) | https://view.shoppinglive.naver.com/replays/2061796

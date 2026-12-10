@@ -10,6 +10,7 @@
 - [음식물처리기 브랜드 비교 — 타깃·페르소나·USP·광고모델](https://newyangs007.github.io/food-waste-insight/brands.html)
 - [음식물처리기 네이버 쇼핑라이브 성과 — 출연자·시청·구매자](https://newyangs007.github.io/food-waste-insight/live.html)
 - [음식물처리기 가격 추이 — 3L·2L 모델 월평균 최저가](https://newyangs007.github.io/food-waste-insight/price.html)
+- [음식물처리기 리뷰 분석 — 인기 모델 별점·장단점·와우/페인포인트](https://newyangs007.github.io/food-waste-insight/review.html)
 - [음식물처리기 검색 트렌드 — 월별 검색량과 계절 인사이트](https://newyangs007.github.io/food-waste-insight/trend.html)
 - [음식물처리기 최신 뉴스 — 판촉·신제품·소송](https://newyangs007.github.io/food-waste-insight/news.html)
 - [음식물처리기 자주 묻는 질문 — 데이터로 답하기](https://newyangs007.github.io/food-waste-insight/faq.html)
